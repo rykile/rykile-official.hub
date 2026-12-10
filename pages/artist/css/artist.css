@@ -1,11 +1,26 @@
 :root {
+  /* Shared RYK!LE Design Tokens */
   --paper: #f5f3ef;
-  --ink: #171715;
-  --muted: #77756f;
-  --line: #d9d6cf;
-  --accent: #b8a7d4;
+  --ink: #171619;
+  --muted: #77737c;
+  --line: #dedbe0;
+
+  --purple: #7652c8;
+  --purple-soft: #e9e2f5;
+
+  /* Artist-specific accent */
+  --accent: #9581b7;
+  --accent-soft: #e6deef;
+
   --dark: #1c1b20;
   --white: #f7f5f1;
+
+  --content-width: 1200px;
+  --page-gutter: 5.5%;
+  --header-height: 72px;
+
+  --radius-small: 2px;
+  --transition-standard: .25s ease;
 }
 
 * { box-sizing: border-box; }
