@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
           name: "SoundCloud",
-          url: "https://soundcloud.com/rykile",
+          url: "https://soundcloud.com/rykile/no-lose?in=rykile/sets/ryk-le&si=ee06eac5398c43dbbe3bf03e7f601cf6&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
           key: "platform-soundcloud"
         }
       ]
@@ -157,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
           name: "SoundCloud",
-          url: "https://soundcloud.com/rykile",
+          url: "https://soundcloud.com/rykile/jung-myself-1?in=rykile/sets/ryk-le&si=e8bab7de209e44d6b58038fa0e971cfa&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
           key: "platform-soundcloud"
         }
       ]
@@ -176,7 +176,7 @@ document.addEventListener("DOMContentLoaded", () => {
       platforms: [
         {
           name: "SoundCloud",
-          url: "https://soundcloud.com/rykile",
+          url: "https://soundcloud.com/rykile/m2fyp8wew7nb?si=cdd2b2638a8f40fe9ab428eeb4e4b883&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
           key: "platform-soundcloud"
         }
       ]
@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
           name: "SoundCloud",
-          url: "https://soundcloud.com/rykile",
+          url: "https://soundcloud.com/rykile/m4a?in=rykile/sets/ryk-le&si=f80ba8aa394b4ac78ad1a062df8068d1&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
           key: "platform-soundcloud"
         }
       ]
@@ -224,7 +224,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
           name: "SoundCloud",
-          url: "https://soundcloud.com/rykile",
+          url: "https://soundcloud.com/rykile/ch-ld?in=rykile/sets/ryk-le&si=6f71536add004971b4eb6942719d95ab&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
           key: "platform-soundcloud"
         }
       ]
