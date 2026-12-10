@@ -136,80 +136,56 @@
 </section>
 
 <!-- WORKS -->
-<section class="section" id="works">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">03 / CREATIVE ARCHIVE</p>
-      <h2>WORKS<span>.</span></h2>
-    </div>
-    <span class="section-aside">RELEASES / PROJECTS</span>
-  </div>
+<div class="work-grid">
 
-  <p class="works-intro">
-    音楽作品のアーカイブ。<br>
-    それぞれの作品に込めた感情や背景も、少しずつ紹介していきます。
-  </p>
+  <button class="work-card" data-track="no-lose" type="button">
+    <span>WORK 01 / SINGLE</span>
+    <h3>No Lose</h3>
+    <p>NOTHING TO LOSE</p>
+    <span class="work-tag">VIEW DETAILS ↗</span>
+  </button>
 
-  <div class="work-grid">
+  <button class="work-card" data-track="jung-myself" type="button">
+    <span>WORK 02 / SINGLE</span>
+    <h3>Jung Myself</h3>
+    <p>SELF / EXPRESSION</p>
+    <span class="work-tag">VIEW DETAILS ↗</span>
+  </button>
 
-    <article class="work-card">
-      <span>RELEASE 01</span>
-      <h3>No Lose</h3>
-      <p>NOTHING TO LOSE</p>
-      <div class="work-links">
-        <a href="https://open.spotify.com/artist/3QT5Domew29dAmnyotCjl0"
-           target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-        <a href="https://soundcloud.com/rykile"
-           target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
-      </div>
-    </article>
+  <button class="work-card" data-track="nandemo" type="button">
+    <span>WORK 03 / RELEASE</span>
+    <h3>なんとでも</h3>
+    <p>ORIGINAL WORK</p>
+    <span class="work-tag">VIEW DETAILS ↗</span>
+  </button>
 
-    <article class="work-card">
-      <span>RELEASE 02</span>
-      <h3>Jung Myself</h3>
-      <p>SELF / EXPRESSION</p>
-      <div class="work-links">
-        <a href="https://open.spotify.com/artist/3QT5Domew29dAmnyotCjl0"
-           target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-        <a href="https://soundcloud.com/rykile"
-           target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
-      </div>
-    </article>
+  <button class="work-card" data-track="kouishou" type="button">
+    <span>WORK 04 / RELEASE</span>
+    <h3>後遺症？</h3>
+    <p>ORIGINAL WORK</p>
+    <span class="work-tag">VIEW DETAILS ↗</span>
+  </button>
 
-    <article class="work-card">
-      <span>RELEASE 03</span>
-      <h3>なんとでも</h3>
-      <p>ORIGINAL WORK</p>
-      <div class="work-links">
-        <a href="https://soundcloud.com/rykile"
-           target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
-      </div>
-    </article>
+  <button class="work-card" data-track="child" type="button">
+    <span>WORK 05 / RELEASE</span>
+    <h3>CH!LD</h3>
+    <p>ORIGINAL WORK</p>
+    <span class="work-tag">VIEW DETAILS ↗</span>
+  </button>
 
-    <article class="work-card">
-      <span>RELEASE 04</span>
-      <h3>後遺症？</h3>
-      <p>ORIGINAL WORK</p>
-      <div class="work-links">
-        <a href="https://open.spotify.com/artist/3QT5Domew29dAmnyotCjl0"
-           target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-        <a href="https://soundcloud.com/rykile"
-           target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
-      </div>
-    </article>
+</div>
 
-    <article class="work-card">
-      <span>RELEASE 05</span>
-      <h3>CH!LD</h3>
-      <p>ORIGINAL WORK</p>
-      <div class="work-links">
-        <a href="https://open.spotify.com/artist/3QT5Domew29dAmnyotCjl0"
-           target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-        <a href="https://soundcloud.com/rykile"
-           target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
-      </div>
-    </article>
+<!-- 楽曲詳細表示エリア -->
+<section class="track-detail" id="track-detail" hidden aria-live="polite">
+  <button class="track-close" id="track-close" type="button">
+    CLOSE ×
+  </button>
 
+  <p class="eyebrow" id="track-label">TRACK DETAILS</p>
+  <h3 id="track-title">Track Title</h3>
+  <p id="track-description">Track description.</p>
+
+  <div class="track-platforms" id="track-platforms">
   </div>
 </section>
 
