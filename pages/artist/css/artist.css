@@ -138,3 +138,89 @@ footer span, footer>a:last-child { font-size: .58rem; letter-spacing: .1em; colo
 .work-links a:hover {
   color: #927eaf;
 }
+
+.work-card {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: transparent;
+  transition:
+    transform .25s ease,
+    background .25s ease,
+    border-color .25s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+  background: rgba(145, 125, 175, .07);
+  border-color: #a899bd;
+}
+
+.work-tag {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: .65rem;
+  letter-spacing: .12em;
+  font-weight: 700;
+}
+
+.track-detail {
+  margin-top: 32px;
+  padding: 36px;
+  border: 1px solid var(--line);
+  background: rgba(145, 125, 175, .06);
+  position: relative;
+}
+
+.track-detail[hidden] {
+  display: none;
+}
+
+.track-detail h3 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 12px 0;
+}
+
+.track-detail p {
+  line-height: 1.9;
+}
+
+.track-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: .7rem;
+  letter-spacing: .1em;
+}
+
+.track-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.track-platforms a {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  font-size: .75rem;
+  font-weight: 700;
+  transition: background .2s ease;
+}
+
+.track-platforms a:hover {
+  background: rgba(145, 125, 175, .14);
+}
+
+@media (max-width: 600px) {
+  .track-detail {
+    padding: 28px 20px;
+  }
+}
