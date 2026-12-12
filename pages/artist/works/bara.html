@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Bara — RYK!LE</title>
+
+  <link rel="stylesheet" href="song-detail.css">
+</head>
+
+<body>
+
+  <main class="song-page">
+
+    <!-- Navigation -->
+    <nav class="song-nav">
+      <a href="../index.html">← Artist</a>
+      <a href="../works.html">Works</a>
+    </nav>
+
+    <!-- Song Header -->
+    <header class="song-header">
+
+      <p class="eyebrow">RYK!LE — ARTIST</p>
+
+      <h1 id="song-title">Bara</h1>
+
+      <p class="song-subtitle">
+        Lyrics / Song Details
+      </p>
+
+      <!-- Song Status -->
+      <span class="song-status" id="song-status">
+        Released
+      </span>
+
+      <p class="song-description">
+        A song by RYK!LE.
+      </p>
+
+    </header>
+
+
+    <!-- Lyrics -->
+    <section class="lyrics-section">
+
+      <div class="section-heading">
+        <h2>Lyrics</h2>
+        <span class="section-label">歌詞</span>
+      </div>
+
+      <!-- Display Settings -->
+      <div class="lyrics-controls">
+
+        <div class="view-switch">
+          <button
+            class="view-btn active"
+            data-view="partial"
+            aria-pressed="true">
+            Partial
+          </button>
+
+          <button
+            class="view-btn"
+            data-view="full"
+            aria-pressed="false">
+            Full
+          </button>
+        </div>
+
+        <label class="line-setting">
+          Lines
+
+          <select id="line-count">
+            <option value="2">2 Lines</option>
+            <option value="3">3 Lines</option>
+          </select>
+        </label>
+
+      </div>
+
+
+      <!-- Lyrics Display -->
+      <div class="lyrics-box">
+
+        <div id="lyrics-content"
+             class="lyrics-content"
+             aria-live="polite">
+
+          <!-- JavaScript inserts lyrics here -->
+
+        </div>
+
+      </div>
+
+
+      <!-- Partial Navigation -->
+      <div id="lyrics-navigation"
+           class="lyrics-navigation">
+
+        <button id="prev-lines" disabled>
+          ← Previous
+        </button>
+
+        <span id="lyrics-progress">
+          1 / 1
+        </span>
+
+        <button id="next-lines">
+          Next →
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- Song Information -->
+    <section class="song-information">
+
+      <h2>About This Song</h2>
+
+      <p>
+        制作背景や楽曲に込めた思いを掲載するエリア。
+      </p>
+
+    </section>
+
+
+    <!-- Credits -->
+    <section class="song-credits">
+
+      <h2>Credits</h2>
+
+      <p>Lyrics : RYK!LE</p>
+      <p>Music : RYK!LE</p>
+
+    </section>
+
+
+    <!-- Listen -->
+    <section class="song-listen">
+
+      <h2>Listen</h2>
+
+      <a href="#" target="_blank" rel="noopener">
+        SoundCloud
+      </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="song-footer">
+
+      <a href="../works.html">
+        ← Back to Works
+      </a>
+
+    </footer>
+
+  </main>
+
+  <script src="../js/lyrics-view.js"></script>
+
+</body>
+</html>
