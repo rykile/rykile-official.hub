@@ -1,10 +1,10 @@
 /* ========================================
    RYK!LE ARTIST
-   Main Stylesheet
+   Complete Stylesheet
 ======================================== */
 
 /* ========================================
-   ROOT
+   01. ROOT
 ======================================== */
 
 :root {
@@ -21,7 +21,6 @@
 
   --content-width: 1200px;
   --gutter: 5.5%;
-
   --header-height: 88px;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -29,10 +28,12 @@
 
 
 /* ========================================
-   RESET
+   02. RESET / BASE
 ======================================== */
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -70,6 +71,7 @@ a {
 
 button {
   font: inherit;
+  -webkit-tap-highlight-color: transparent;
 }
 
 button,
@@ -90,7 +92,7 @@ a:focus-visible {
 
 
 /* ========================================
-   GLOBAL
+   03. GLOBAL LAYOUT
 ======================================== */
 
 .section {
@@ -98,7 +100,6 @@ a:focus-visible {
     calc(100% - var(--gutter) * 2),
     var(--content-width)
   );
-
   margin-inline: auto;
 }
 
@@ -108,7 +109,6 @@ a:focus-visible {
 
 .section-index {
   margin: 0 0 12px;
-
   color: var(--purple);
 
   font-size: 11px;
@@ -127,14 +127,13 @@ a:focus-visible {
 
 .section-aside {
   margin: 15px 0 0;
-
   color: var(--muted);
   font-size: 13px;
 }
 
 
 /* ========================================
-   HEADER
+   04. HEADER
 ======================================== */
 
 .site-header {
@@ -181,7 +180,6 @@ a:focus-visible {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.13em;
-
   transition: color 0.25s ease;
 }
 
@@ -192,7 +190,7 @@ a:focus-visible {
 
 
 /* ========================================
-   LANGUAGE SWITCHER
+   05. LANGUAGE SWITCHER
 ======================================== */
 
 .language-switcher {
@@ -202,7 +200,6 @@ a:focus-visible {
   align-items: center;
 
   min-height: 38px;
-
   padding: 4px;
 
   border: 1px solid var(--line);
@@ -225,7 +222,6 @@ a:focus-visible {
   z-index: 2;
 
   flex: 0 0 30px;
-
   width: 30px;
   height: 30px;
 
@@ -234,7 +230,6 @@ a:focus-visible {
   justify-content: center;
 
   padding: 0;
-
   border: 0;
   border-radius: 50%;
 
@@ -255,7 +250,6 @@ a:focus-visible {
   bottom: -1px;
 
   padding: 0 3px;
-
   border-radius: 5px;
 
   background: var(--purple);
@@ -275,18 +269,16 @@ a:focus-visible {
   overflow: hidden;
 
   pointer-events: none;
+  white-space: nowrap;
 
   transition:
     max-width 0.45s var(--ease),
     opacity 0.25s ease;
-
-  white-space: nowrap;
 }
 
 .language-switcher.is-open .language-options {
   max-width: 190px;
   opacity: 1;
-
   pointer-events: auto;
 }
 
@@ -294,7 +286,6 @@ a:focus-visible {
   flex: 0 0 auto;
 
   padding: 7px 10px;
-
   border: 0;
   border-radius: 999px;
 
@@ -323,7 +314,7 @@ a:focus-visible {
 
 
 /* ========================================
-   HERO
+   06. HERO
 ======================================== */
 
 .hero {
@@ -332,7 +323,6 @@ a:focus-visible {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
-
   gap: 7%;
 
   padding-block: 100px 125px;
@@ -345,7 +335,6 @@ a:focus-visible {
 
 .eyebrow {
   margin: 0 0 23px;
-
   color: var(--purple);
 
   font-size: 11px;
@@ -373,7 +362,6 @@ a:focus-visible {
 
 .hero-note {
   margin: 18px 0 0;
-
   color: var(--muted);
   font-size: 12px;
 }
@@ -382,7 +370,6 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-
   margin-top: 38px;
 }
 
@@ -394,7 +381,6 @@ a:focus-visible {
   justify-content: center;
 
   padding: 13px 22px;
-
   border: 1px solid var(--ink);
   border-radius: 999px;
 
@@ -434,7 +420,7 @@ a:focus-visible {
 
 
 /* ========================================
-   HERO ART
+   07. HERO ART
 ======================================== */
 
 .hero-art {
@@ -452,10 +438,8 @@ a:focus-visible {
 
 .orbit {
   position: absolute;
-
   border: 1px solid rgba(118, 82, 200, 0.2);
   border-radius: 50%;
-
   pointer-events: none;
 }
 
@@ -476,19 +460,16 @@ a:focus-visible {
   aspect-ratio: 1;
 
   overflow: hidden;
-
   border-radius: 50%;
 
-  background:
-    radial-gradient(
-      circle at 35% 25%,
-      #d7cde7,
-      #a99ac4 48%,
-      #5d4d7b
-    );
+  background: radial-gradient(
+    circle at 35% 25%,
+    #d7cde7,
+    #a99ac4 48%,
+    #5d4d7b
+  );
 
-  box-shadow:
-    0 30px 80px rgba(50, 35, 80, 0.14);
+  box-shadow: 0 30px 80px rgba(50, 35, 80, 0.14);
 }
 
 .photo {
@@ -497,7 +478,6 @@ a:focus-visible {
 
   object-fit: cover;
   object-position: center;
-
   border-radius: 50%;
 }
 
@@ -536,9 +516,9 @@ a:focus-visible {
   left: 50%;
 
   width: max-content;
+  margin: 0;
 
   color: var(--muted);
-
   font-size: 9px;
   letter-spacing: 0.22em;
 
@@ -547,12 +527,11 @@ a:focus-visible {
 
 
 /* ========================================
-   ABOUT
+   08. ABOUT
 ======================================== */
 
 .about-section {
   padding-block: 120px;
-
   border-top: 1px solid var(--line);
 }
 
@@ -583,7 +562,6 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-
   margin-top: 30px;
 }
 
@@ -594,7 +572,6 @@ a:focus-visible {
   border-radius: 999px;
 
   color: var(--muted);
-
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -602,12 +579,11 @@ a:focus-visible {
 
 
 /* ========================================
-   MUSIC
+   09. MUSIC
 ======================================== */
 
 .music-section {
   padding-block: 120px;
-
   border-top: 1px solid var(--line);
 }
 
@@ -638,7 +614,6 @@ a:focus-visible {
   gap: 20px;
 
   padding-bottom: 10px;
-
   border-bottom: 1px solid var(--ink);
 
   font-size: 12px;
@@ -656,19 +631,44 @@ a:focus-visible {
 
 
 /* ========================================
-   WORKS
+   10. WORKS
 ======================================== */
 
 .works-section {
   padding-block: 120px;
-
   border-top: 1px solid var(--line);
 }
 
+/* Internal scrolling is limited to the work-card area */
 .works-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: start;
   gap: 38px 24px;
+
+  max-height: 650px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 4px 12px 18px 4px;
+
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
+
+.works-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.works-grid::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.works-grid::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--accent);
 }
 
 .work-card {
@@ -679,11 +679,10 @@ a:focus-visible {
   align-items: flex-start;
 
   padding: 0;
-
   border: 0;
+
   background: transparent;
   color: var(--ink);
-
   text-align: left;
 
   cursor: pointer;
@@ -696,7 +695,6 @@ a:focus-visible {
   aspect-ratio: 1;
 
   display: block;
-
   overflow: hidden;
 
   background: #e7e3e9;
@@ -704,12 +702,10 @@ a:focus-visible {
 
 .work-image::after {
   content: "";
-
   position: absolute;
   inset: 0;
 
   background: rgba(28, 27, 32, 0);
-
   transition: background 0.4s ease;
 }
 
@@ -739,7 +735,6 @@ a:focus-visible {
 
 .work-meta {
   margin-top: 18px;
-
   color: var(--muted);
 
   font-size: 9px;
@@ -759,7 +754,6 @@ a:focus-visible {
   margin-top: 9px;
 
   color: var(--purple);
-
   font-size: 11px;
   font-weight: 600;
 
@@ -771,21 +765,8 @@ a:focus-visible {
 }
 
 
-.works-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 38px 24px;
-
-  max-height: 650px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-
-  padding: 4px 12px 18px 4px;
-}
-
-
 /* ========================================
-   TRACK DETAIL
+   11. TRACK DETAIL
 ======================================== */
 
 .track-detail {
@@ -811,7 +792,6 @@ a:focus-visible {
 
 .track-label {
   margin: 0;
-
   color: var(--purple);
 
   font-size: 10px;
@@ -839,7 +819,6 @@ a:focus-visible {
   justify-content: center;
 
   padding: 0;
-
   border: 1px solid var(--line);
   border-radius: 50%;
 
@@ -865,7 +844,6 @@ a:focus-visible {
 
 .track-description {
   max-width: 760px;
-
   margin: 26px 0 0;
 
   color: #55515a;
@@ -877,7 +855,6 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-
   margin-top: 28px;
 }
 
@@ -886,7 +863,6 @@ a:focus-visible {
   align-items: center;
 
   padding: 10px 16px;
-
   border: 1px solid var(--line);
   border-radius: 999px;
 
@@ -907,18 +883,16 @@ a:focus-visible {
 
 
 /* ========================================
-   CONNECT
+   12. CONNECT
 ======================================== */
 
 .connect-section {
   padding-block: 120px;
-
   border-top: 1px solid var(--line);
 }
 
 .connect-content > p {
   max-width: 650px;
-
   margin: 0;
 
   color: var(--muted);
@@ -929,7 +903,6 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 30px;
-
   margin-top: 35px;
 }
 
@@ -939,7 +912,6 @@ a:focus-visible {
   gap: 12px;
 
   padding-bottom: 8px;
-
   border-bottom: 1px solid var(--line);
 
   font-size: 13px;
@@ -957,7 +929,7 @@ a:focus-visible {
 
 
 /* ========================================
-   FOOTER
+   13. FOOTER
 ======================================== */
 
 .site-footer {
@@ -967,7 +939,6 @@ a:focus-visible {
   gap: 25px;
 
   padding: 35px var(--gutter);
-
   border-top: 1px solid var(--line);
 }
 
@@ -977,7 +948,6 @@ a:focus-visible {
 
 .footer-copy {
   margin: 0;
-
   color: var(--muted);
   font-size: 10px;
 }
@@ -998,7 +968,7 @@ a:focus-visible {
 
 
 /* ========================================
-   ANIMATIONS
+   14. ANIMATION
 ======================================== */
 
 @keyframes detail-enter {
@@ -1015,11 +985,10 @@ a:focus-visible {
 
 
 /* ========================================
-   TABLET
+   15. TABLET
 ======================================== */
 
 @media (max-width: 1000px) {
-
   :root {
     --header-height: 78px;
   }
@@ -1039,9 +1008,7 @@ a:focus-visible {
 
   .hero {
     min-height: auto;
-
     grid-template-columns: 1fr 0.85fr;
-
     padding-block: 100px;
   }
 
@@ -1057,16 +1024,14 @@ a:focus-visible {
   .about-content {
     gap: 6%;
   }
-
 }
 
 
 /* ========================================
-   MOBILE
+   16. MOBILE
 ======================================== */
 
 @media (max-width: 700px) {
-
   :root {
     --gutter: 6%;
     --header-height: auto;
@@ -1120,7 +1085,6 @@ a:focus-visible {
   .hero {
     grid-template-columns: 1fr;
     gap: 75px;
-
     padding-block: 85px 100px;
   }
 
@@ -1187,6 +1151,7 @@ a:focus-visible {
   .works-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px 14px;
+    max-height: 620px;
   }
 
   .work-meta {
@@ -1218,19 +1183,16 @@ a:focus-visible {
   .site-footer {
     flex-wrap: wrap;
     gap: 15px;
-
     padding-block: 28px;
   }
-
 }
 
 
 /* ========================================
-   SMALL MOBILE
+   17. SMALL MOBILE
 ======================================== */
 
 @media (max-width: 390px) {
-
   .header-right {
     gap: 8px;
   }
@@ -1259,16 +1221,14 @@ a:focus-visible {
   .work-meta {
     letter-spacing: 0.08em;
   }
-
 }
 
 
 /* ========================================
-   REDUCED MOTION
+   18. REDUCED MOTION
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
@@ -1277,5 +1237,4 @@ a:focus-visible {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
 }
