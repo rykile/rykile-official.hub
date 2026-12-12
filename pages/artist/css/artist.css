@@ -771,6 +771,19 @@ a:focus-visible {
 }
 
 
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px 24px;
+
+  max-height: 650px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  padding: 4px 12px 18px 4px;
+}
+
+
 /* ========================================
    TRACK DETAIL
 ======================================== */
