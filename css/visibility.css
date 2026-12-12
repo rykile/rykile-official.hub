@@ -1,0 +1,13 @@
+/* =====================================
+   GLOBAL VISIBILITY
+===================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+/* Optional hidden state animation */
+
+.visibility-hidden {
+  display: none !important;
+}
